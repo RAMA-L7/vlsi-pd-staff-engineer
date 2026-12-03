@@ -1,0 +1,12 @@
+# vlsi-pd-staff-engineer
+
+> Multi-agent RTL-to-GDSII physical design framework with deterministic Sky130 HD stage-gate verification.
+
+- **Repository:** https://github.com/RAMA-L7/vlsi-pd-staff-engineer
+- **Website:** https://rama-l7.github.io/vlsi-pd-staff-engineer/
+- **Author Portfolio:** https://rama-l7.github.io/portfolio/
+
+## Overview
+
+- 15-stage Sky130 HD RTL-to-GDSII deterministic regression pipeline across Yosys/EQY formal equivalence, OpenROAD, OpenSTA, and KLayout DRC/LVS.
+- 9-specialist advisory agent discipline paired with SHA-256 hash-bound GateController stage enforcement.
