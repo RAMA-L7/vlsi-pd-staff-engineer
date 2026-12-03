@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VLSI PD Staff Engineer — Visual Architecture &amp; RTL-to-GDSII Workbench</title>
+  <meta name="description" content="Visual architecture, animated RTL-to-GDSII flow reel, and interactive silicon workbench for RAMA-L7/vlsi-pd-staff-engineer on Sky130 HD." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/tokens.css" />
+  <link rel="stylesheet" href="./src/styles/layout.css" />
+  <link rel="stylesheet" href="./src/styles/components.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#overview">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="2" stroke="currentColor" stroke-width="1.4" opacity="0.45" />
+          <rect x="7" y="7" width="18" height="18" stroke="#d89a52" stroke-width="1.4" />
+          <path d="M16 2V7M16 25V30M2 16H7M25 16H30" stroke="#d89a52" stroke-width="1.4" />
+          <rect x="12" y="12" width="8" height="8" fill="#2bb673" fill-opacity="0.25" stroke="#2bb673" stroke-width="1.2" />
+        </svg>
+        <div class="brand-title">
+          <span class="brand-name">vlsi-pd-staff-engineer</span>
+          <span class="brand-meta">RAMA-L7 · Multi-Design v2.0</span>
+        </div>
+      </a>
+
+      <div class="topbar-telemetry">
+        <span class="pill-spec pill-hide-sm">HEAD <strong>849fe91</strong></span>
+        <span class="pill-spec pill-hide-sm">PDK <strong>Sky130 HD</strong></span>
+        <button type="button" class="theme-toggle" id="theme-toggle">Theme: GDSII Graphite</button>
+        <a class="repo-link" href="https://github.com/RAMA-L7/vlsi-pd-staff-engineer" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="rail" aria-label="Section index">
+      <p class="rail-heading">Visual Index</p>
+      <nav class="rail-nav">
+        <a class="rail-link is-active" href="#overview"><span class="rail-num">00</span><span>Die &amp; Flow Reel</span></a>
+        <a class="rail-link" href="#qualification"><span class="rail-num">01</span><span>Project State</span></a>
+        <a class="rail-link" href="#pipeline"><span class="rail-num">02</span><span>16-Stage Diagram</span></a>
+        <a class="rail-link" href="#designs"><span class="rail-num">03</span><span>Silicon &amp; Timing</span></a>
+        <a class="rail-link" href="#agents"><span class="rail-num">04</span><span>Agent Topology</span></a>
+        <a class="rail-link" href="#provenance"><span class="rail-num">05</span><span>Commit &amp; Pins</span></a>
+        <a class="rail-link" href="#quickstart"><span class="rail-num">06</span><span>Run CLI</span></a>
+      </nav>
+
+      <div class="rail-status-card">
+        <span class="status-tag status-warn">2 / 5 Audit</span>
+        <div>
+          Academic Sky130 HD demo. No foundry signoff, IR drop, or EM claimed.
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-col">
+      <!-- 00 · HERO VISUAL + PLAYABLE FLOW REEL -->
+      <section id="overview" class="section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div>
+              <div class="hero-eyebrow">
+                <span class="status-tag status-pass">test_counter: 16/16 PASS</span>
+                <span class="status-tag status-fail">soc_ctrl: SS FAIL</span>
+              </div>
+
+              <h1 class="hero-headline">
+                RTL-to-GDSII,<br />
+                <span class="accent-phrase">gated by fresh proof.</span>
+              </h1>
+
+              <p class="hero-sub">
+                16-stage deterministic Sky130 HD pipeline with 9 specialist agents, formal LEC gates, and zero hidden failures.
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#qualification">Project State Map ↓</a>
+                <a class="btn" href="#pipeline">16-Stage Block Diagram</a>
+                <a class="btn" href="https://github.com/RAMA-L7/vlsi-pd-staff-engineer" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="hero-facts">
+              <div class="hero-fact">
+                <div class="hero-fact-label">Baseline Checks</div>
+                <div class="hero-fact-value num">95 / 95</div>
+                <div class="hero-fact-sub">20/20 bit-identical</div>
+              </div>
+              <div class="hero-fact">
+                <div class="hero-fact-label">Fault &amp; Test Suite</div>
+                <div class="hero-fact-value num">613 + N1–N7</div>
+                <div class="hero-fact-sub">7/7 faults caught</div>
+              </div>
+              <div class="hero-fact">
+                <div class="hero-fact-label">SHA-256 Pins</div>
+                <div class="hero-fact-value num">22 / 22</div>
+                <div class="hero-fact-sub">Sky130 HD/HS locked</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="die-viewer-root"></div>
+        </div>
+      </section>
+
+      <!-- 01 · PROJECT CURRENT STATE BLOCK DIAGRAM -->
+      <section id="qualification" class="section"></section>
+
+      <!-- 02 · INTERACTIVE SVG 16-STAGE BLOCK DIAGRAM -->
+      <section id="pipeline" class="section"></section>
+
+      <!-- 03 · SILICON STACK PHOTO + VISUAL TIMING BARS -->
+      <section id="designs" class="section"></section>
+
+      <!-- 04 · AGENT TOPOLOGY SVG + 3-FIX BREAKER -->
+      <section id="agents" class="section"></section>
+
+      <!-- 05 · PROVENANCE & PINS -->
+      <section id="provenance" class="section"></section>
+
+      <!-- 06 · QUICK START -->
+      <section id="quickstart" class="section">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">06 · Run Locally</div>
+            <h2 class="section-title">Preflight &amp; Baseline Commands</h2>
+          </div>
+        </div>
+
+        <div class="quickstart-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="panel-title">1 · Preflight Check</span>
+              <button type="button" class="copy-btn" data-copy-text="&amp; D:\tools\venv\Scripts\python.exe regression\checks\stage00_preflight.py regression\project_config.template.json --out-dir .\out_preflight --require-tool yosys --require-tool openroad">Copy</button>
+            </div>
+            <div class="panel-body">
+              <pre class="code-block"><code>&amp; D:\tools\venv\Scripts\python.exe `
+    regression\checks\stage00_preflight.py `
+    regression\project_config.template.json `
+    --out-dir .\out_preflight `
+    --require-tool yosys --require-tool openroad</code></pre>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <span class="panel-title">2 · Isolated Baseline Run</span>
+              <button type="button" class="copy-btn" data-copy-text="&amp; D:\tools\venv\Scripts\python.exe -m assistant baseline --design test_counter --run-id demo_r1">Copy</button>
+            </div>
+            <div class="panel-body">
+              <pre class="code-block"><code>&amp; D:\tools\venv\Scripts\python.exe -m assistant baseline `
+    --design test_counter --run-id demo_r1</code></pre>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div>
+            <strong>RAMA-L7 / vlsi-pd-staff-engineer</strong> · Rama Krishna Ketha · Sky130 HD
+          </div>
+          <div>
+            HEAD <code>849fe91</code> (baseline <code>45e4251</code>) · Supervised Academic Demo · No foundry signoff claimed
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

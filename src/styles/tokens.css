@@ -1,0 +1,93 @@
+/* ==========================================================================
+   Design Tokens — GDSII Graphite (default) & Cleanroom Blueprint (light)
+   ========================================================================== */
+
+:root {
+  --font-display: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, monospace;
+
+  /* GDSII Graphite — Dark Metrology Palette */
+  --bg-canvas: #090b0d;
+  --bg-surface: #0f1216;
+  --bg-elevated: #151920;
+  --bg-inset: #07090b;
+  --bg-hover: #1b2029;
+
+  --border-subtle: rgba(236, 239, 244, 0.08);
+  --border-strong: rgba(236, 239, 244, 0.16);
+  --border-accent: rgba(216, 154, 82, 0.45);
+
+  --ink-primary: #eceff4;
+  --ink-secondary: #a1aab8;
+  --ink-muted: #687385;
+
+  /* Copper interconnect accent */
+  --accent: #d89a52;
+  --accent-bright: #eab36f;
+  --accent-dim: rgba(216, 154, 82, 0.12);
+
+  /* Strictly semantic engineering verdicts */
+  --status-pass: #2bb673;
+  --status-pass-bg: rgba(43, 182, 115, 0.1);
+  --status-pass-border: rgba(43, 182, 115, 0.3);
+
+  --status-fail: #e04f5f;
+  --status-fail-bg: rgba(224, 79, 95, 0.1);
+  --status-fail-border: rgba(224, 79, 95, 0.32);
+
+  --status-warn: #d99b38;
+  --status-warn-bg: rgba(217, 155, 56, 0.1);
+  --status-warn-border: rgba(217, 155, 56, 0.3);
+
+  --status-info: #5ea1f2;
+  --status-info-bg: rgba(94, 161, 242, 0.1);
+  --status-info-border: rgba(94, 161, 242, 0.3);
+
+  --grid-line: rgba(236, 239, 244, 0.035);
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 18px 40px -24px rgba(0, 0, 0, 0.75);
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+}
+
+html[data-theme='paper'] {
+  /* Cleanroom Blueprint — Light Drafting Vellum */
+  --bg-canvas: #f4f2ed;
+  --bg-surface: #fbfaf7;
+  --bg-elevated: #ece9e0;
+  --bg-inset: #e5e1d7;
+  --bg-hover: #e4e0d5;
+
+  --border-subtle: rgba(18, 22, 28, 0.1);
+  --border-strong: rgba(18, 22, 28, 0.22);
+  --border-accent: rgba(168, 98, 24, 0.45);
+
+  --ink-primary: #14171c;
+  --ink-secondary: #48505e;
+  --ink-muted: #707987;
+
+  --accent: #a86218;
+  --accent-bright: #8a4e0f;
+  --accent-dim: rgba(168, 98, 24, 0.1);
+
+  --status-pass: #15804b;
+  --status-pass-bg: rgba(21, 128, 75, 0.09);
+  --status-pass-border: rgba(21, 128, 75, 0.28);
+
+  --status-fail: #be2b3c;
+  --status-fail-bg: rgba(190, 43, 60, 0.09);
+  --status-fail-border: rgba(190, 43, 60, 0.3);
+
+  --status-warn: #9f6712;
+  --status-warn-bg: rgba(159, 103, 18, 0.1);
+  --status-warn-border: rgba(159, 103, 18, 0.3);
+
+  --status-info: #2563eb;
+  --status-info-bg: rgba(37, 99, 235, 0.08);
+  --status-info-border: rgba(37, 99, 235, 0.26);
+
+  --grid-line: rgba(18, 22, 28, 0.045);
+  --shadow-panel: 0 1px 2px rgba(18, 22, 28, 0.05);
+}

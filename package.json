@@ -1,0 +1,11 @@
+{
+  "name": "vlsi-pd-staff-engineer-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Technical monograph and interactive engineering workbench for RAMA-L7/vlsi-pd-staff-engineer (RTL-to-GDSII Sky130 HD physical design framework).",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "serve": "node scripts/serve.js"
+  },
+  "license": "MIT"
+}
