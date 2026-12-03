@@ -1,6 +1,8 @@
 # VLSI PD Staff Engineer — Project Website
 
-Interactive technical monograph and engineering workbench for [`RAMA-L7/vlsi-pd-staff-engineer`](https://github.com/RAMA-L7/vlsi-pd-staff-engineer) (commit `45e4251`).
+Interactive technical monograph and engineering workbench for [`RAMA-L7/vlsi-pd-staff-engineer`](https://github.com/RAMA-L7/vlsi-pd-staff-engineer) (commit `849fe91`).
+
+**Live Site:** [https://rama-l7.github.io/vlsi-pd-staff-engineer/](https://rama-l7.github.io/vlsi-pd-staff-engineer/)
 
 ## Features
 

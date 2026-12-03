@@ -4,6 +4,8 @@
 
 **[main] — Multi-Design Framework v2.0**
 
+**Live Project Website:** [https://rama-l7.github.io/vlsi-pd-staff-engineer/](https://rama-l7.github.io/vlsi-pd-staff-engineer/) (source in [`website/`](website/))
+
 This repository provides a deterministic, scripted RTL-to-GDSII physical-design regression plus advisory agent/skill process guidance. The executable executor is `regression/run_regression.ps1` and `assistant/`; "agents" and "skills" are documentation/process guidance, **not** a claim that live AI agents performed the EDA runs (see "Automated executor vs AI-agent orchestration" below).
 
 **Status**: The 15-stage OpenROAD-based regression is executable from this repository via the documented baseline command (see "One documented baseline command" below). The authoritative status of this checkout is the single qualification matrix immediately below; all other tables in this README are dated historical context.
