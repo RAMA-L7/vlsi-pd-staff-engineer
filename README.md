@@ -2,9 +2,23 @@
 
 ## Multi-Agent Engineering Framework — Multi-Design v2.0
 
-**[main] — Multi-Design Framework v2.0**
+**[main] — Multi-Design Framework v2.0** · **Live Workbench:** [https://rama-l7.github.io/vlsi-pd-staff-engineer/](https://rama-l7.github.io/vlsi-pd-staff-engineer/) (source in [`website/`](website/))
 
-**Live Project Website:** [https://rama-l7.github.io/vlsi-pd-staff-engineer/](https://rama-l7.github.io/vlsi-pd-staff-engineer/) (source in [`website/`](website/))
+<p align="center">
+  <a href="https://rama-l7.github.io/vlsi-pd-staff-engineer/">
+    <img src="website/assets/img/workbench-preview.png" alt="VLSI PD Staff Engineer — Interactive RTL-to-GDSII Workbench" width="900" />
+  </a>
+</p>
+
+### 3-Line Quick Start (`test_counter` Sky130 HD Baseline)
+
+> **Scope notice:** Supervised academic/research demonstration (`2 / 5 — NOT READY` in [the external assessment](docs/EXTERNAL_ASSESSMENT_STATUS.md)); `test_counter` passes 16/16 academic stages (`95/95` checks), `soc_ctrl` fails SS timing (retained), and no foundry signoff is claimed. Use the project venv Python (not the Windows Store stub — see [`docs/SETUP.md`](docs/SETUP.md)).
+
+```powershell
+git clone https://github.com/RAMA-L7/vlsi-pd-staff-engineer.git && cd vlsi-pd-staff-engineer
+& D:\tools\venv\Scripts\python.exe regression\checks\stage00_preflight.py regression\project_config.template.json --out-dir .\out_preflight --require-tool yosys --require-tool openroad
+& D:\tools\venv\Scripts\python.exe -m assistant baseline --design test_counter --run-id demo_r1
+```
 
 This repository provides a deterministic, scripted RTL-to-GDSII physical-design regression plus advisory agent/skill process guidance. The executable executor is `regression/run_regression.ps1` and `assistant/`; "agents" and "skills" are documentation/process guidance, **not** a claim that live AI agents performed the EDA runs (see "Automated executor vs AI-agent orchestration" below).
 
